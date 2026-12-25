@@ -1,0 +1,12 @@
+H=2 binary catalogs 4060 {'early_cut_incorrect': 3286, 'undercounted_keys': 1800, 'counts_restored_on_page': 762, 'empty': 7081, 'calls': 36540, 'lost_children': 611}
+Figure 1 [('000', 2), ('010', 1), ('100', 1), ('110', 1)] layer charges [6, 4] successors 111 x 1 / END
+Strict filter, childless deep prefix, 38 facts and provisional count 1 -> 2 passed
+Independent wave samples 960 slice schedules 3096
+Moment identities and signed recovery 32768
+Greedy test family, lengths 1..9 passed
+Three-pass slots mod 64 15625 wrong if only pivots cleared 15000
+Four 11-valued digits 42 slices 34122 ports 14641 transpose entries, overwrite errors 14641
+Layout-pair subtractions 30 direct responses 726
+Signed references at l=2 (toy / actual) and 8193 (actual)  -1 / 1 / 8192
+Exponent threshold 42143/862 slack at 49 95/1724
+Formal k=638 instances, 481 successor-family sizes and 8193 padding indices passed

@@ -1,0 +1,80 @@
+{
+  "compiler": "Lean (version 4.34.0, x86_64-unknown-linux-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)",
+  "results": [
+    {
+      "source": "V3/r3/Budget.lean",
+      "sha256": "de201cbfc5929e0c2e9b1c2aa3fded459a01b75ea545d2694ad5469ae248c242",
+      "output": "ef2491bdb57adef13a13a131e68f8944de444e45419f34f99b16757cb1cf7259",
+      "queries": 11,
+      "declarations": [
+        "Budget.contraction",
+        "Budget.deletion",
+        "Budget.weight",
+        "Budget.margin",
+        "Budget.poly",
+        "Budget.volume",
+        "Budget.capacity",
+        "Budget.bits",
+        "Budget.pad",
+        "Budget.room",
+        "Budget.slopeCode"
+      ]
+    },
+    {
+      "source": "V3/r3/Cyclic49.lean",
+      "sha256": "61e3ed2a8d814d14e2f67b8e915e979983642d185f4f4818e04dbe6033b7a304",
+      "output": "5be231b88ddb0c670934308ee20f7d54969af4be5abc26094013135fd90b9ff9",
+      "queries": 5,
+      "declarations": [
+        "Cyclic49.cell_score",
+        "Cyclic49.block_score",
+        "Cyclic49.good_iff",
+        "Cyclic49.rises",
+        "Cyclic49.enough"
+      ]
+    },
+    {
+      "source": "V3/r3/Slice.lean",
+      "sha256": "18991791f7b5f8073916ab8f02ba5add6c255ac3b98165e40c833581c3c55564",
+      "output": "47e075339523f7ed6abe6a9c5d8006f0aaef5160f8504740e38f7c927c5cd18f",
+      "queries": 10,
+      "declarations": [
+        "Slice.inv",
+        "Slice.enoughZero",
+        "Slice.coefficient",
+        "Slice.exactSlice",
+        "Slice.sliceSize",
+        "Slice.preserved",
+        "Slice.cross",
+        "Slice.isolate",
+        "Slice.equivalent",
+        "Slice.allCodes"
+      ]
+    },
+    {
+      "source": "V3/r3/evidence/Basis.lean",
+      "sha256": "bdee5c5acbc3beaaa6b8879c5dadff211ba6dd3ebd5e11066319815d9a295b16",
+      "output": "53edad30d75d906cbc2ee801cf6a6ca27ff55a0363b5ef9c3cdfd3867e20696d",
+      "queries": 3,
+      "declarations": [
+        "Basis.single",
+        "Basis.tensor",
+        "Basis.recover"
+      ]
+    },
+    {
+      "source": "V3/r3/evidence/Prefix.lean",
+      "sha256": "1556e990b7fd2bf8cbb9479e0782a9f2d38573b572146eb89549d03e7ec027fe",
+      "output": "478d60046002d635209b0c59947183d2330e89c5c6929ecf39d7a9635dd6210d",
+      "queries": 6,
+      "declarations": [
+        "CompactWitness.price",
+        "CompactWitness.total",
+        "CompactWitness.front_size",
+        "CompactWitness.keep",
+        "CompactWitness.retain",
+        "CompactWitness.witness"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "constants": {
+    "probe_bit_lengths": 29,
+    "pressure_widths": 481,
+    "layout_deletion_margin_times_100": 66560,
+    "weight_margin_times_500": 240640,
+    "clock_slack": "95/1724"
+  },
+  "slices": [
+    {
+      "p": 11,
+      "g": 2,
+      "arrays_in_basis": 121,
+      "requests": 9,
+      "distinct": 3,
+      "ports": 79,
+      "retained": 21,
+      "ordered_pairs": 2,
+      "transpose_errors_if_overwriting": 968
+    },
+    {
+      "p": 3,
+      "g": 4,
+      "arrays_in_basis": 81,
+      "requests": 45,
+      "distinct": 11,
+      "ports": 821,
+      "retained": 65,
+      "ordered_pairs": 30,
+      "transpose_errors_if_overwriting": 3948
+    },
+    {
+      "p": 2,
+      "g": 6,
+      "arrays_in_basis": 64,
+      "requests": 423,
+      "distinct": 42,
+      "ports": 9130,
+      "retained": 63,
+      "ordered_pairs": 380,
+      "transpose_errors_if_overwriting": 27348
+    }
+  ],
+  "coupled": {
+    "side": 32,
+    "short_axis": 2,
+    "arrays": 24,
+    "active_destinations": 128,
+    "signed_references": 192,
+    "duplicate_signed": 32,
+    "product_entries_checked": 4352,
+    "wrong_entries_if_deduplicated": {
+      "2": 35,
+      "4": 44,
+      "64": 63,
+      "4096": 64
+    }
+  }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "90c79dd51c625e971991c2fd0fa44450d64d7a466dbce4eb16aa7cfba86d193a",
+    "out": "a275c51ee7c0336dff4f678a7717af628002a9c354ac852e01937bcfc9ae0c06",
+    "script": "V3/area49/check.py"
+  },
+  {
+    "file": "540a91046b70cac4fd0950ab8cf9a91d19c7b010910c5492ad228df7949a6e28",
+    "out": "bd8fa41c9a4d3a070b39b515a472387f4913a89246391172d409c9ea49d3dd75",
+    "script": "V3/lastaudit/check.py"
+  },
+  {
+    "file": "a0cbc439d5f398c68fbbc739d0c0749d35c9af420757fac6c40aecf872068eef",
+    "out": "b5607ae674597c82ed3bb66d463586103434630280a960b6b2fb99571c05ceb0",
+    "script": "V3/pagecheck/check.py"
+  },
+  {
+    "file": "c5495948582ce940f29b0c583af56c272dda32f6e06747e0f5280e4059e17bf6",
+    "out": "749d9f14932aa2aa4ea323d06098dae904c6565510d9a11cdfa32a80d85a1f47",
+    "script": "V3/r3/evidence/check.py"
+  },
+  {
+    "file": "716b349746fe74b742c831bdf5c6bb9306824d008e120e35c698da9cffad21a6",
+    "out": "67617470b0b51d8a05b5b290226c59350e5d20313bf27db288164f1cc3b7212f",
+    "script": "V3/typeset/check.py"
+  }
+]

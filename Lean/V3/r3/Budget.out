@@ -1,0 +1,11 @@
+'Budget.contraction' depends on axioms: [propext]
+'Budget.deletion' depends on axioms: [propext]
+'Budget.weight' depends on axioms: [propext]
+'Budget.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.poly' depends on axioms: [propext, Quot.sound]
+'Budget.volume' depends on axioms: [propext, Quot.sound]
+'Budget.capacity' depends on axioms: [propext, Quot.sound]
+'Budget.bits' depends on axioms: [propext]
+'Budget.pad' depends on axioms: [propext]
+'Budget.room' does not depend on any axioms
+'Budget.slopeCode' does not depend on any axioms

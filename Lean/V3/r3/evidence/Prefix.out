@@ -1,0 +1,6 @@
+'CompactWitness.price' depends on axioms: [propext]
+'CompactWitness.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactWitness.front_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactWitness.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactWitness.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactWitness.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

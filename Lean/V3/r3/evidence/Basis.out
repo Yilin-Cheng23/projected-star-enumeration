@@ -1,0 +1,3 @@
+'Basis.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Basis.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Basis.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+@exactSlice : ∀ {D I A : Type} [inst : Zero D] [inst_1 : DecidableEq D] [inst_2 : Fintype D] [inst_3 : Fintype I]
+  [inst_4 : DecidableEq I] [inst_5 : CommRing A] (q : ℕ) (F : Finset I) (u : I → D) (a : (I → D) → A),
+  q ≤ #F → recover F u (kept q a) = ∑ x, if ∀ i ∉ F, u i = x i then a x else 0
+'Slice.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.enoughZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.exactSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+@sliceSize : ∀ {D I : Type} [inst : Zero D] [inst_1 : Fintype D] [inst_2 : Fintype I] [inst_3 : DecidableEq I]
+  (F : Finset I), #(Fintype.piFinset (allowed F)) = Fintype.card D ^ (Fintype.card I - #F)
+@isolate : ∀ {D I A : Type} [inst : Zero D] [inst_1 : DecidableEq D] [inst_2 : Fintype D] [inst_3 : Fintype I]
+  [inst_4 : DecidableEq I] [inst_5 : CommRing A] {T : Type} [inst_6 : DecidableEq T] [inst_7 : Fintype T] (q : ℕ)
+  (j : T) (C : T → Finset I) (row a : (I → D) → A) (v : T → (I → D) → A),
+  (∀ (h : T), h ≠ j → q ≤ #(C j \ C h)) →
+    ∑ x, (row (mask (C j) x) * ∑ h, v h (mask (univ \ C h) x)) * a x -
+        ∑ h ∈ univ.erase j, correction q (C j) (C h) row (v h) a =
+      ∑ x, term (C j) (C j) row (v j) x * a x
+'Slice.sliceSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@equivalent : ∀ {D I A : Type} [inst : Zero D] [inst_1 : DecidableEq D] [inst_2 : Fintype D] [inst_3 : Fintype I]
+  [inst_4 : DecidableEq I] [inst_5 : CommRing A] (q : ℕ) (a b : (I → D) → A),
+  kept q a = kept q b ↔ ∀ (F : Finset I), #F = q → marginal a F = marginal b F
+'Slice.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slice.allCodes' depends on axioms: [propext, Classical.choice, Quot.sound]

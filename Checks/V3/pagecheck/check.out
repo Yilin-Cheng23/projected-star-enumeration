@@ -1,0 +1,13 @@
+{
+  "cuts_inside_block": 3286,
+  "deep_nodes_losing_all_children": 1136,
+  "empty_initial": 1,
+  "empty_successors": 7088,
+  "fetch_comparisons": 36600,
+  "instances": 4072,
+  "last_page_full": 1499,
+  "signal_checks": 4096,
+  "synthetic_profiles": 95822,
+  "triangular_patterns": 1024,
+  "waves_leaving_unresolved_suffix": 16
+}
